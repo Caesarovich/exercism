@@ -9,7 +9,10 @@
 
   # https://devenv.sh/languages/
   languages.javascript.enable = true;
-  languages.go.enable = true;
+  languages.go = {
+    enable = true;
+    # version = "1.17.0";
+  };
   languages.dart.enable = true;
   languages.crystal.enable = true;
   languages.zig.enable = true;
@@ -28,8 +31,7 @@
 
   # https://devenv.sh/basics/
   enterShell = ''
-    hello         # Run scripts directly
-    git --version # Use packages
+    exercism version
   '';
 
   # https://devenv.sh/tasks/
