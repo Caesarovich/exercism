@@ -5,18 +5,9 @@
   env.GREET = "devenv";
 
   # https://devenv.sh/packages/
-  packages = [ pkgs.git pkgs.exercism pkgs.python313Packages.pytest ];
+  packages = [ pkgs.git pkgs.exercism ];
 
   # https://devenv.sh/languages/
-  languages.javascript.enable = true;
-  languages.go = {
-    enable = true;
-    # version = "1.17.0";
-  };
-  languages.dart.enable = true;
-  languages.crystal.enable = true;
-  languages.zig.enable = true;
-  languages.python.enable = true;
 
   # https://devenv.sh/processes/
   # processes.dev.exec = "${lib.getExe pkgs.watchexec} -n -- ls -la";
